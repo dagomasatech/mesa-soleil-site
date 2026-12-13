@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#dfd0bd">
+  <meta name="description" content="Move around one table and discover Mesa Soleil, one seat at a time.">
+  <title>One Table, Five Seats — Mesa Soleil</title>
+  <link rel="preload" as="image" href="assets/photos/tabletop-photoreal.png">
+  <link rel="stylesheet" href="pov.css">
+  <script type="module" src="pov-app.js"></script>
+</head>
+<body>
+  <main class="experience" id="experience">
+    <canvas id="table-scene" aria-label="Top-down view of one table. Scroll to travel between five photo compositions and select a Polaroid to explore a photograph." role="img"></canvas>
+    <div class="fallback" id="fallback" hidden role="status">This scene needs WebGL. Scroll through the page to visit the five stories and use the story controls to explore photographs.</div>
+
+    <header class="topbar">
+      <a class="wordmark" href="#top" aria-label="Mesa Soleil, return to the first seat">mesa <i>soleil</i><sup>®</sup></a>
+      <div class="top-note"><span aria-hidden="true">✳</span> A TABLE FULL OF STORIES</div>
+    </header>
+
+    <section class="seat-intro" aria-live="polite" aria-atomic="true">
+      <p class="seat-kicker"><span class="seat-index">01</span><span class="kicker-rule"></span><span class="seat-label">THE WORLD OF MESA SOLEIL</span></p>
+      <h1 class="seat-title">A seat at<br>the <em>table.</em></h1>
+      <p class="seat-description">Good food begins a story. The people around it make it yours.</p>
+      <button class="story-open" type="button">Explore this story <span aria-hidden="true">↗</span></button>
+    </section>
+
+    <div class="scene-caption" aria-hidden="true"><span>90° OVER THE TABLE · FIVE PLATES</span><span class="camera-readout" hidden></span></div>
+    <div class="journey-progress" aria-hidden="true"><span></span></div>
+    <div class="scroll-prompt"><span class="scroll-arrow" aria-hidden="true">↓</span><span>SCROLL TO CHANGE SEATS</span></div>
+    <div class="scroll-track" aria-hidden="true"></div>
+  </main>
+
+  <dialog class="story-dialog" id="story-dialog" aria-labelledby="story-title">
+    <div class="story-bar"><span class="dialog-seat">SEAT 01 / 05</span><button class="dialog-close" type="button" aria-label="Close story">Close <span aria-hidden="true">×</span></button></div>
+    <div class="story-layout">
+      <div class="story-copy"><p class="story-kicker">A STORY AT THE TABLE</p><h2 id="story-title">A seat at<br>the <em>table.</em></h2><p class="story-text"></p><button class="story-next" type="button">Next seat <span aria-hidden="true">→</span></button></div>
+      <div class="story-gallery"><figure class="story-feature"><img id="story-photo" alt=""><figcaption id="story-photo-caption"></figcaption></figure><div class="story-thumbnails" role="group" aria-label="Choose a photograph from this story"></div></div>
+    </div>
+  </dialog>
+
+  <dialog class="contact-dialog" id="contact-dialog" aria-labelledby="contact-title">
+    <button class="dialog-close contact-close" type="button" aria-label="Close contact form">Close <span aria-hidden="true">×</span></button>
+    <div class="contact-inner"><p class="story-kicker">THE NEXT STORY IS YOURS</p><h2 id="contact-title">Your table,<br><em>your story.</em></h2><p class="contact-intro">Tell us what you have in mind and start a conversation with Mesa Soleil.</p>
+      <form id="contact-form">
+        <label>Your name<input name="name" autocomplete="name" required placeholder="Name"></label>
+        <label>Email address<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+        <label>Your idea<textarea name="message" rows="3" required placeholder="A gathering, a date, an idea…"></textarea></label>
+        <button class="send-button" type="submit">Prepare your note <span aria-hidden="true">↗</span></button>
+      </form>
+      <p class="contact-note">The form prepares an email draft. Add Mesa Soleil’s verified contact address before sending.</p>
+    </div>
+  </dialog>
+  <div class="toast" role="status" aria-live="polite"></div>
+    <noscript>This interactive table experience requires JavaScript.</noscript>
+</body>
+</html>
