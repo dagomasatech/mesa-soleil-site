@@ -1,4 +1,4 @@
-﻿:root{
+:root{
   color-scheme:light;
   --ink:#25172b;
   --plum:#28172f;
@@ -27,7 +27,7 @@ button{color:inherit}
   color:var(--olive);background:rgba(255,250,243,.97);border-bottom:1px solid #e9e1d6;
 }
 .brand-link{display:flex;width:132px;height:80px;align-items:center;justify-content:flex-start}
-.brand-logo{display:block;width:118px;height:76px;object-fit:contain}
+.brand-logo{display:block;width:118px;height:76px;object-fit:contain;mix-blend-mode:multiply}
 .site-nav{display:flex;align-items:center;justify-content:center;gap:clamp(22px,4vw,58px)}
 .site-nav a,.site-nav button{
   position:relative;padding:9px 0;border:0;background:transparent;color:var(--olive);

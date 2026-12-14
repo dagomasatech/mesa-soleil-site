@@ -1,4 +1,4 @@
-﻿import {MesaPOVEngine} from './pov-engine.js';
+import {MesaPOVEngine} from './pov-engine.js?v=20261214-3photos';
 
 const stories=[
   {
